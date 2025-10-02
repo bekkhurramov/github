@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6 font-sans">
+<form class="form bg-white shadow-md rounded-xl p-4 w-80 space-y-3">
+    <label for="name" class="block font-semibold">Name</label>
+    <input required type="text" id="name" class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400">
+
+    <label for="age" class="block font-semibold">Age</label>
+    <input required type="text" id="age" class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400">
+
+    <label for="img" class="block font-semibold">Image URL</label>
+    <input type="text" id="img" placeholder="https://..." class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400">
+
+    <button type="submit" class="w-full bg-indigo-600 text-white font-bold py-2 rounded-lg hover:bg-indigo-700 transition">
+        Submit
+    </button>
+</form>
+
+<div class="result mt-6 space-y-4"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
